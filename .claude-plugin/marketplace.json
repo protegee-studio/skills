@@ -11,14 +11,14 @@
       "source": "./plugins/ai-answers-audit",
       "description": "A free AI answers audit: the questions buyers ask ChatGPT and other engines, who gets recommended, what AI gets wrong, and what to fix.",
       "license": "MIT",
-      "homepage": "https://github.com/protegee-studio/ai-answers-audit/tree/main/plugins/ai-answers-audit"
+      "homepage": "https://github.com/protegee-studio/skills/tree/main/plugins/ai-answers-audit"
     },
     {
       "name": "ad-breakdown",
       "source": "./plugins/ad-breakdown",
       "description": "Break down how any ad is built, then get three hooks for your own product. Works from pasted words, screenshots, a video or a link. No account needed.",
       "license": "MIT",
-      "homepage": "https://github.com/protegee-studio/ai-answers-audit/tree/main/plugins/ad-breakdown"
+      "homepage": "https://github.com/protegee-studio/skills/tree/main/plugins/ad-breakdown"
     }
   ]
 }

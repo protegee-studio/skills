@@ -23,7 +23,7 @@ This is one careful pass on one day. It does not run on a schedule, keep history
 ### Claude Code
 
 ```
-/plugin marketplace add protegee-studio/ai-answers-audit
+/plugin marketplace add protegee-studio/skills
 /plugin install ai-answers-audit@protegee
 ```
 
@@ -32,14 +32,14 @@ Then ask: "run an AI answers audit for example.com".
 From a terminal:
 
 ```bash
-claude plugin marketplace add protegee-studio/ai-answers-audit
+claude plugin marketplace add protegee-studio/skills
 claude plugin install ai-answers-audit@protegee
 ```
 
 ### Cursor
 
 ```bash
-git clone https://github.com/protegee-studio/ai-answers-audit.git protegee-skills
+git clone https://github.com/protegee-studio/skills.git protegee-skills
 mkdir -p ~/.cursor/skills
 cp -R protegee-skills/plugins/ai-answers-audit/skills/ai-answers-audit ~/.cursor/skills/
 ```

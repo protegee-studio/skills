@@ -9,7 +9,7 @@ It works from pasted words, screenshots, a video file or a link. If it could not
 In Claude Code:
 
 ```
-/plugin marketplace add protegee-studio/ai-answers-audit
+/plugin marketplace add protegee-studio/skills
 /plugin install ad-breakdown@protegee
 ```
 

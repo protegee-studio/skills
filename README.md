@@ -14,7 +14,7 @@ Free skills your coding agent runs. MIT licensed. They need no Protegee Studio a
 Add the collection once, then install the ones you want.
 
 ```
-/plugin marketplace add protegee-studio/ai-answers-audit
+/plugin marketplace add protegee-studio/skills
 /plugin install ad-breakdown@protegee
 /plugin install ai-answers-audit@protegee
 ```
@@ -24,7 +24,7 @@ Then ask: "break down this ad" or "run an AI answers audit for example.com".
 ### Cursor
 
 ```bash
-git clone https://github.com/protegee-studio/ai-answers-audit.git protegee-skills
+git clone https://github.com/protegee-studio/skills.git protegee-skills
 mkdir -p ~/.cursor/skills
 cp -R protegee-skills/plugins/*/skills/* ~/.cursor/skills/
 ```
