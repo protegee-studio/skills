@@ -1,0 +1,11 @@
+{
+  "name": "ad-breakdown",
+  "version": "1.0.0",
+  "description": "Break down how any ad is built, then get three hooks for your own product. Works from pasted words, screenshots, a video or a link. No account needed.",
+  "author": {
+    "name": "Protegee Studio",
+    "url": "https://protegee.studio"
+  },
+  "homepage": "https://github.com/protegee-studio/ai-answers-audit",
+  "license": "MIT"
+}
