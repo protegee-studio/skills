@@ -13,3 +13,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 -I plugins/ai-answers-audit/skills/ai-answers-audit/scripts/tests/test_scripts.py
+      - run: python3 -I plugins/selfie-ad/skills/selfie-ad/scripts/tests/test_check_words.py
+      - run: python3 -I plugins/ad-gap-map/skills/ad-gap-map/scripts/tests/test_gap_table.py

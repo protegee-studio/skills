@@ -19,6 +19,20 @@
       "description": "Break down how any ad is built, then get three hooks for your own product. Works from pasted words, screenshots, a video or a link. No account needed.",
       "license": "MIT",
       "homepage": "https://github.com/protegee-studio/skills/tree/main/plugins/ad-breakdown"
+    },
+    {
+      "name": "selfie-ad",
+      "source": "./plugins/selfie-ad",
+      "description": "Write a short talking-to-camera ad with three openings and a prompt for any AI video tool, then check every word said in the finished clip. Never invents customers. No account needed.",
+      "license": "MIT",
+      "homepage": "https://github.com/protegee-studio/skills/tree/main/plugins/selfie-ad"
+    },
+    {
+      "name": "ad-gap-map",
+      "source": "./plugins/ad-gap-map",
+      "description": "Find what buyers ask for that no competitor's ad says, with the counts, the quotes and an ad idea for each. Works from pasted reviews and ads. No account needed.",
+      "license": "MIT",
+      "homepage": "https://github.com/protegee-studio/skills/tree/main/plugins/ad-gap-map"
     }
   ]
 }

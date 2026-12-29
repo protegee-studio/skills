@@ -1,0 +1,11 @@
+{
+  "name": "selfie-ad",
+  "version": "1.0.0",
+  "description": "Write a short talking-to-camera ad with three openings and a prompt for any AI video tool, then check every word said in the finished clip. Never invents customers. No account needed.",
+  "author": {
+    "name": "Protegee Studio",
+    "url": "https://protegee.studio"
+  },
+  "homepage": "https://github.com/protegee-studio/skills",
+  "license": "MIT"
+}

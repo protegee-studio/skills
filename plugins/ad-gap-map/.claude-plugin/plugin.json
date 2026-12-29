@@ -1,0 +1,11 @@
+{
+  "name": "ad-gap-map",
+  "version": "1.0.0",
+  "description": "Find what buyers ask for that no competitor's ad says, with the counts, the quotes and an ad idea for each. Works from pasted reviews and ads. No account needed.",
+  "author": {
+    "name": "Protegee Studio",
+    "url": "https://protegee.studio"
+  },
+  "homepage": "https://github.com/protegee-studio/skills",
+  "license": "MIT"
+}
