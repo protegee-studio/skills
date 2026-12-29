@@ -39,9 +39,9 @@ claude plugin install ai-answers-audit@protegee
 ### Cursor
 
 ```bash
-git clone https://github.com/protegee-studio/ai-answers-audit.git
+git clone https://github.com/protegee-studio/ai-answers-audit.git protegee-skills
 mkdir -p ~/.cursor/skills
-cp -R skills/plugins/ai-answers-audit/skills/ai-answers-audit ~/.cursor/skills/
+cp -R protegee-skills/plugins/ai-answers-audit/skills/ai-answers-audit ~/.cursor/skills/
 ```
 
 Or copy the same folder to `.cursor/skills/ai-answers-audit` in one project.
